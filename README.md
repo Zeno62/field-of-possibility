@@ -10,6 +10,7 @@
 - [中文完整阅读](https://zeno62.github.io/field-of-possibility/zh-Hans/official-v5.html)
 - [English reader](https://zeno62.github.io/field-of-possibility/en/official-v5.html)
 - [下载中心 / Downloads](https://zeno62.github.io/field-of-possibility/downloads.html)
+- [回话之前 / Before You Reply](skills/before-you-reply/) · 用自己常用的 AI 助手改写难回的消息，或选读 26 个双语问题。Draft a reply or explore a question with your own AI assistant.
 
 ## 文件 / Files
 
