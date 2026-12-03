@@ -1,0 +1,17 @@
+body { max-width: 42rem; margin: auto; padding: 1.25rem; color: #172629; font: 1rem/1.45 system-ui, sans-serif; }
+a { color: #175478; }
+h1 { line-height: 1.2; }
+h2, h3 { margin: 1.15rem 0 .35rem; line-height: 1.25; }
+blockquote { margin: .4rem 0; padding-inline-start: .65rem; border-inline-start: 2px solid #50646a; }
+ul { margin: .35rem 0; padding-inline-start: 1.2rem; }
+li { margin-block: .35rem; break-inside: avoid; }
+.line { display: block; min-height: 1.35rem; border-block-end: 1px solid #728080; }
+footer { margin-block-start: 1rem; font-size: .9em; }
+@page { margin: 14mm; }
+@media print {
+  body { max-width: none; padding: 0; color: #000; font-size: 10.5pt; }
+  nav { display: none; }
+  h1 { margin: 0 0 .45rem; font-size: 17pt; }
+  h2, h3 { margin-top: .7rem; font-size: 12pt; break-after: avoid; }
+  .line { min-height: 1.2rem; }
+}
